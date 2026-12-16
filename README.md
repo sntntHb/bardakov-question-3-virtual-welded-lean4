@@ -1,5 +1,7 @@
 # Affirmative Resolution of Bardakov's Question 3 (`arXiv:1409.2823`, Section 8.3) in Pure Lean 4
 
+[![Verify Lean 4](https://github.com/sntntHb/bardakov-question-3-virtual-welded-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bardakov-question-3-virtual-welded-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264774.svg)](https://doi.org/10.5281/zenodo.25264774)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0%20%28Init--only%29-blue)](https://lean-lang.org/)
 [![Axioms](https://img.shields.io/badge/Custom%20Axioms-0-brightgreen)](#formal-verification)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR%20%234956-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4956)
