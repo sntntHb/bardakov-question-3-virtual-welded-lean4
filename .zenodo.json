@@ -1,0 +1,23 @@
+{
+  "title": "Affirmative Resolution of Bardakov's Question 3 (arXiv:1409.2823, Section 8.3) in Pure Lean 4",
+  "description": "From R. Fenn, D. P. Ilyutko, L. H. Kauffman, and V. O. Manturov, Unsolved problems in virtual knot theory and combinatorial knot theory (arXiv:1409.2823, Section 8.3, \"Questions from V. Bardakov\", Question 3; catalog ID FORM-21552):",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1409.2823",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
